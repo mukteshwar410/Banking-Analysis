@@ -22,6 +22,7 @@ Provides an **executive overview** and serves as the main navigation hub.
 * **Business Lending:** $2.60 Billion
 
 ### 2. Loan Analysis (Focus: Lending Portfolio)
+![image](https://github.com/mukteshwar410/Banking-Analysis/blob/main/Loan%20Analysis.png)
 Analyzes the distribution and concentration of loans.
 * **Key Loan Figures:** Total Loan, Bank Loan ($1.77bn), Business Lending ($2.60bn), and CC Balance ($9.53M).
 * **Distribution Insights:**
@@ -29,6 +30,7 @@ Analyzes the distribution and concentration of loans.
     * **BR & Occupation:** Visualizations clearly show which Banking Relationships and Occupations drive the highest sum of Bank Loans.
 
 ### 3. Deposit Analysis (Focus: Funding Base)
+![image](https://github.com/mukteshwar410/Banking-Analysis/blob/main/Deposit%20Analysis.png)
 Analyzes the composition and stability of the deposit base.
 * **Key Deposit Figures:** Total Deposit, Bank Deposit ($2.01bn), Saving Account Amt, and Checking Account Amt.
 * **Distribution Insights:**
