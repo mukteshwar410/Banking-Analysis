@@ -13,8 +13,9 @@ The primary objective was to transform raw banking data into interactive, visual
 ## 📊 Dashboard Views and Key Metrics
 
 The analysis is segmented into three interactive views:
-![image](https://github.com/mukteshwar410/Banking-Analysis/blob/main/Screenshot%202025-10-08%20221612.png)
+
 ### 1. Home / Summary
+![image](https://github.com/mukteshwar410/Banking-Analysis/blob/main/Home.png)
 Provides an **executive overview** and serves as the main navigation hub.
 * **Total Clients:** 3,000
 * **Total Loan:** $4.38 Billion
