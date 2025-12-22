@@ -44,4 +44,4 @@ Analyzes the composition and stability of the deposit base.
 
 * **Data Visualization:** **Power BI** (Desktop & Service)
 * **Data Transformation:** **Power Query (M Language)** for cleaning and shaping the data.
-* **Modeling & Calculation:** **DAX (Data Analysis
+* **Modeling & Calculation:** DAX (Data Analysis)
